@@ -1,0 +1,30 @@
+ 1225  nano threads_mutex.c
+ 1226  clear
+ 1227  ls
+ 1228  gcc -o th_m threads_mutex.c -pthread
+ 1229  ./th_m > result_threads_mutex.txt 2>&1 
+ 1230  ./th_m
+ 1231  cat result_threads_mutex.txt
+ 1232  ./th
+ 1233  ./th_m
+ 1234  ls
+ 1235  cd ..
+ 1236  mkdir task3_java
+ 1237  cd task3_java
+ 1238  nano ThreadDemo.java
+ 1239  clear
+ 1240  javac ThreadDemo.java
+ 1241  java ThreadDemo > result_thread_demo.txt 2>&1 
+ 1242  java ThreadDemo 
+ 1243  cat result_thread_demo.txt
+ 1244  nano RunnableDemo.java 
+ 1245  javac RunnableDemo.java
+ 1246  java RunnableDemo > result_runnable_demo.txt 2>&1 
+ 1247  java RunnableDemo
+ 1248  cat result_runnable_demo.txt
+ 1249  nano PoolDemo.java 
+ 1250  javac PoolDemo.java 
+ 1251  java PoolDemo > result_pool_demo.txt 2>&1 
+ 1252  cat result_pool_demo.txt 
+ 1253  java PoolDemo
+ 1254  history | tail -n 30 > command_used_java.txt 

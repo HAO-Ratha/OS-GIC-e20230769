@@ -1,0 +1,20 @@
+ 1212  cat command_used_socket.txt 
+ 1213  tree
+ 1214  cd ..
+ 1215  mkdir task2_threads
+ 1216  ls
+ 1217  cd task2_threads 
+ 1218  ls
+ 1219  nano threads.c
+ 1220  gcc -o th threads.c -pthread
+ 1221  ./th
+ 1222  ./th > result_threads.txt 2>&1
+ 1223  cat result_threads.txt
+ 1224  ./th
+ 1225  nano threads_mutex.c
+ 1226  clear
+ 1227  ls
+ 1228  gcc -o th_m threads_mutex.c -pthread
+ 1229  ./th_m > result_threads_mutex.txt 2>&1 
+ 1230  ./th_m
+ 1231  cat result_threads_mutex.txt

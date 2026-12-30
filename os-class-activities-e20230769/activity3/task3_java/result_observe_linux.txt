@@ -1,0 +1,21 @@
+ratha      68000     433   68000  0    5 15:40 pts/0    00:00:00 ./th_ob
+ratha      68000     433   68001  0    5 15:40 pts/0    00:00:00 ./th_ob
+ratha      68000     433   68002  0    5 15:40 pts/0    00:00:00 ./th_ob
+ratha      68000     433   68003  0    5 15:40 pts/0    00:00:00 ./th_ob
+ratha      68000     433   68004  0    5 15:40 pts/0    00:00:00 ./th_ob
+ratha      68022   41069   68022  0    1 15:40 pts/2    00:00:00 grep --color=auto th_ob
+    PID    SPID TTY          TIME CMD
+    433     433 pts/0    00:00:00 bash
+    PID    SPID TTY          TIME CMD
+    433     433 pts/0    00:00:00 bash
+--- /proc/<PID>/task/ listing ---
+433
+    PID     LWP NLWP PSR STAT COMMAND
+    433     433    1   0 Ss+  bash
+    PID    PPID PSR COMMAND
+      7       2   4 init
+    431       2   8 SessionLeader
+    434       2   1 login
+   2525       2  12 login
+  41063       2   4 SessionLeader
+  44142       2   6 SessionLeader
