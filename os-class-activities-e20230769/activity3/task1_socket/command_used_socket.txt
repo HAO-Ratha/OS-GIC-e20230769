@@ -1,0 +1,20 @@
+ 1191  ./s > result_server.txt 
+ 1192  cat result_server.txt 
+ 1193  rm result_server.txt
+ 1194  ls
+ 1195  ./s > result.txt 2>&1 &
+ 1196  sleep
+ 1197  sleep 1
+ 1198  ./cl > result_client.txt 2>&1
+ 1199  wait
+ 1200  cat result_server.txt result_client.txt > result_socket.txt 
+ 1201  ls
+ 1202  mv result.txt result_server.txt 
+ 1203  cat result_server.txt result_client.txt > result_socket.txt 
+ 1204  ls
+ 1205  cat result_socket.txt  
+ 1206  cat result_server.txt  
+ 1207  $ history | tail -n 20 > command_used_socket.txt 
+ 1208  history -help
+ 1209  history -h
+ 1210  history | tail -n 20 > command_used_socket.txt 
